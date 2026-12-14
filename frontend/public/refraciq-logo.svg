@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="RefracIQ furnace emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="55%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#fde047" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)" stroke="#334155" stroke-width="2" />
+  <!-- Refractory brick arch -->
+  <path d="M14 50 V30 A18 18 0 0 1 50 30 V50 H41 V31 A9 9 0 0 0 23 31 V50 Z" fill="#f97316" opacity="0.92" />
+  <!-- Brick mortar lines -->
+  <path d="M14 38 H23 M41 38 H50 M14 44 H23 M41 44 H50 M22 16 L26 23 M42 16 L38 23 M32 12 V20" stroke="#0f172a" stroke-width="2" stroke-linecap="round" />
+  <!-- Inner thermal core -->
+  <path d="M32 27 C36 33 38 37 38 41.5 A6 6 0 0 1 26 41.5 C26 37 28 33 32 27 Z" fill="url(#flame)" />
+  <circle cx="32" cy="42" r="2.4" fill="#fef9c3" />
+</svg>

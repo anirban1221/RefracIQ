@@ -1,0 +1,121 @@
+id,name,family,aliases,al2o3_pct,sio2_pct,mgo_pct,cr2o3_pct,c_free_pct,max_service_c,max_service_atmosphere,air_limit_c,k_1000_w_mk,k_ref_c,k_method,bulk_density_g_cm3,open_porosity_pct,ccs_mpa,hmor_mpa,rul_t05_c,thermal_shock_cycles,shock_protocol,slag_index,source_ids,confidence,updated
+CC-0005,"fireclay, low-duty 24% Al2O3",fireclay,"chamotte, low duty",24.0,54.3,,,,1250,oxidising,,0.85,1000,hot-wire,1.95,23.0,66.0,6.6,1130,38,water-quench-1000,1,"S-001;S-006",medium,2025-03-05
+CC-0008,"fireclay, medium-duty 28% Al2O3",fireclay,,28.0,50.2,,,,1300,oxidising,,0.9,1000,hot-wire,2.0,23.1,66.0,6.6,1180,38,water-quench-1000,2,S-001,high,2025-04-06
+CC-0012,fireclay 30% Al2O3,fireclay,chamotte 30,30.0,59.6,,,,1350,oxidising,,0.95,1000,hot-wire,2.05,14.3,31.0,3.1,1230,16,water-quench-1000,2,S-001,high,2025-05-07
+CC-0014,fireclay 36% Al2O3,fireclay,,36.0,53.6,,,,1400,oxidising,,1.1,1000,hot-wire,2.12,14.3,31.0,3.1,1280,16,water-quench-1000,2,"S-001;S-006",high,2025-06-08
+CC-0017,"fireclay, high-duty 40% Al2O3",fireclay,super-duty firebrick,40.0,49.5,,,,1450,oxidising,,1.2,1000,hot-wire,2.18,14.3,31.0,3.1,1330,16,water-quench-1000,2,S-001,medium,2025-07-09
+CC-0019,"fireclay, super-duty 42% Al2O3",fireclay,,42.0,47.5,,,,1480,oxidising,,1.25,1000,hot-wire,2.2,14.4,31.0,3.1,1360,16,water-quench-1000,2,S-001,high,2025-08-10
+CC-0022,"fireclay castable, 35% Al2O3",fireclay,"dense castable, fireclay",35.0,52.9,,,,1400,oxidising,,1.05,1000,hot-wire,2.15,15.6,36.0,3.6,1280,19,water-quench-1000,2,"S-001;S-006",high,2025-09-11
+CC-0024,"fireclay castable, conventional",fireclay,,25.0,62.9,,,,1350,oxidising,,1.0,1000,hot-wire,2.08,15.6,37.0,3.7,1230,19,water-quench-1000,2,S-001,high,2025-10-12
+CC-0027,"fireclay, insulating-backed 30%",fireclay,,30.0,57.8,,,,1300,oxidising,,0.8,1000,hot-wire,1.8,15.7,37.0,3.7,1180,19,water-quench-1000,1,S-001,medium,2025-11-13
+CC-0029,"fireclay mortar, air-set",fireclay,"jointing mortar, fireclay",25.0,62.8,,,,1400,oxidising,,1.0,1000,hot-wire,2.0,15.7,37.0,3.7,1280,19,water-quench-1000,2,"S-001;S-006",high,2025-03-14
+CC-0031,"fireclay, phosphate-bonded plastic",fireclay,"plastic refractory, fireclay",28.0,58.2,,,,1540,oxidising,,1.45,1000,hot-wire,2.45,16.9,42.0,4.2,1420,22,water-quench-1000,2,S-001,high,2025-04-15
+CC-0034,fireclay ramming mix,fireclay,,28.0,58.2,,,,1450,oxidising,,1.2,1000,hot-wire,2.25,16.9,42.0,4.2,1330,22,water-quench-1000,2,S-001,high,2025-05-16
+CC-0037,"gunning mix, fireclay base",fireclay,,28.0,58.1,,,,1350,oxidising,,1.0,1000,hot-wire,2.0,17.0,42.0,4.2,1230,22,water-quench-1000,2,"S-001;S-006",medium,2025-06-17
+CC-0040,"fireclay, semi-silica 20% Al2O3",fireclay,semi-silica brick,20.0,64.5,,,,1300,oxidising,,1.05,1000,hot-wire,1.92,18.2,47.0,4.7,1180,26,water-quench-1000,2,S-001,high,2025-07-18
+CC-0043,"fireclay, chrome-free kiln furniture",fireclay,,30.0,54.5,,,,1420,oxidising,,1.15,1000,hot-wire,2.16,18.2,47.0,4.7,1300,26,water-quench-1000,2,S-001,high,2025-08-19
+CC-0045,"fireclay, abrasion-resistant 38%",fireclay,AR fireclay,38.0,46.5,,,,1420,oxidising,,1.3,1000,hot-wire,2.3,18.3,47.0,4.7,1300,26,water-quench-1000,2,"S-001;S-006",high,2025-09-20
+CC-0055,"silica brick, 93% SiO2",silica,coke-oven silica,1.6,95.2,,,,1620,oxidising,,1.6,1000,hot-wire,1.82,21.3,36.0,4.7,1580,8,water-quench-1000,2,"S-002;S-011",high,2025-02-03
+CC-0058,"silica brick, super-duty 95%",silica,,1.6,95.2,,,,1650,oxidising,,1.7,1000,hot-wire,1.84,21.4,36.0,4.7,1610,8,water-quench-1000,2,"S-002;S-011",high,2025-03-04
+CC-0061,"silica brick, 95% SiO2",silica,dinas brick,1.9,95.7,,,,1650,oxidising,,1.75,1000,hot-wire,1.85,22.1,39.0,5.1,1610,9,water-quench-1000,2,"S-002;S-011",high,2025-04-05
+CC-0063,"silica, glass-tank crown 96%",silica,crown silica,1.9,95.7,,,,1700,oxidising,,1.8,1000,hot-wire,1.88,22.1,39.0,5.1,1660,9,water-quench-1000,2,"S-002;S-011",high,2025-05-06
+CC-0064,"fused silica, slip cast",silica,"quartz ware, fused",1.9,95.7,,,,1700,oxidising,,1.6,1000,hot-wire,1.9,22.1,39.0,5.1,1660,9,water-quench-1000,2,"S-002;S-011",high,2025-06-07
+CC-0066,"silica, lightweight insulating",silica,,1.9,95.8,,,,1500,oxidising,,0.55,400,panel,1.1,22.1,39.0,5.1,1460,10,water-quench-1000,1,"S-002;S-011",medium,2025-07-08
+CC-0068,"silica mortar, hot-set",silica,,1.9,95.8,,,,1620,oxidising,,1.4,1000,hot-wire,1.8,22.1,39.0,5.1,1580,10,water-quench-1000,2,"S-002;S-011",high,2025-08-09
+CC-0070,fused silica castable,silica,,2.1,96.3,,,,1650,oxidising,,1.5,1000,hot-wire,1.86,22.9,41.0,5.4,1610,11,water-quench-1000,2,"S-002;S-011",high,2025-09-10
+CC-0080,high-alumina 45% Al2O3,high-alumina,,45.0,45.4,,,,1400,oxidising,,1.25,1000,hot-wire,2.22,21.6,107.0,11.6,1330,24,water-quench-1000,3,S-004,medium,2025-01-02
+CC-0082,high-alumina 48% Al2O3,high-alumina,,48.0,42.4,,,,1430,oxidising,,1.3,1000,hot-wire,2.26,21.6,107.0,11.6,1360,24,water-quench-1000,3,"S-004;S-013",high,2025-02-03
+CC-0085,"andalusite brick, 55% Al2O3",high-alumina,andalusite,55.0,35.4,,,,1500,oxidising,,1.55,1000,hot-wire,2.45,21.6,107.0,11.6,1430,24,water-quench-1000,3,S-004,high,2025-03-04
+CC-0088,high-alumina 50% Al2O3,high-alumina,,50.0,40.3,,,,1450,oxidising,,1.35,1000,hot-wire,2.3,21.7,107.0,11.7,1380,24,water-quench-1000,3,"S-004;S-013",high,2025-04-05
+CC-0090,high-alumina 60% Al2O3,high-alumina,,60.0,36.5,,,,1500,oxidising,,1.5,1000,hot-wire,2.4,15.5,55.0,5.5,1430,9,water-quench-1000,3,S-004,high,2025-05-06
+CC-0092,"sillimanite brick, 62% Al2O3",high-alumina,sillimanite,62.0,34.5,,,,1550,oxidising,,1.6,1000,hot-wire,2.48,15.5,55.0,5.5,1480,9,water-quench-1000,3,"S-004;S-013",medium,2025-06-07
+CC-0095,high-alumina 70% Al2O3,high-alumina,,70.0,26.4,,,,1600,oxidising,,1.65,1000,hot-wire,2.55,15.6,55.0,5.6,1530,9,water-quench-1000,3,S-004,high,2025-07-08
+CC-0097,"mullite, 72% Al2O3",high-alumina,mullite brick,72.0,24.4,,,,1600,oxidising,,1.7,1000,hot-wire,2.52,15.6,55.0,5.6,1530,9,water-quench-1000,3,"S-004;S-013",high,2025-08-09
+CC-0100,high-alumina 80% Al2O3,high-alumina,,80.0,16.6,,,,1650,oxidising,,1.85,1000,hot-wire,2.7,15.4,53.0,5.4,1580,9,water-quench-1000,3,S-004,high,2025-09-10
+CC-0103,bauxite-based 85% Al2O3,high-alumina,bauxite brick,85.0,11.6,,,,1700,oxidising,,2.0,1000,hot-wire,2.85,15.4,54.0,5.4,1630,9,water-quench-1000,3,"S-004;S-013",high,2025-10-11
+CC-0106,high-alumina 90% Al2O3,high-alumina,,90.0,6.6,,,,1700,oxidising,,2.2,1000,hot-wire,2.9,15.4,54.0,5.4,1630,9,water-quench-1000,3,S-004,medium,2025-11-12
+CC-0109,"mullite castable, 72% Al2O3",high-alumina,,72.0,24.5,,,,1600,oxidising,,1.75,1000,hot-wire,2.55,15.5,54.0,5.5,1530,9,water-quench-1000,3,"S-004;S-013",high,2025-01-13
+CC-0112,"medium-cement castable, 55%",high-alumina,MCC 55,55.0,40.7,,,,1500,oxidising,,1.55,1000,hot-wire,2.38,16.3,61.0,6.3,1430,11,water-quench-1000,3,S-004,high,2025-02-14
+CC-0115,"conventional castable, 50% Al2O3",high-alumina,,50.0,45.6,,,,1450,oxidising,,1.5,1000,hot-wire,2.35,16.4,62.0,6.4,1380,11,water-quench-1000,3,"S-004;S-013",high,2025-03-15
+CC-0118,"low-cement castable, 60% Al2O3",high-alumina,LCC 60,60.0,35.6,,,,1500,oxidising,,1.6,1000,hot-wire,2.42,16.4,62.0,6.4,1430,11,water-quench-1000,3,S-004,high,2025-04-16
+CC-0121,"dense castable, 90% Al2O3",high-alumina,ULCC 90,90.0,4.8,,,,1700,oxidising,,2.4,1000,hot-wire,3.0,17.2,69.0,7.2,1630,13,water-quench-1000,4,"S-004;S-013",medium,2025-05-17
+CC-0124,"self-flow castable, 80% Al2O3",high-alumina,,80.0,14.7,,,,1650,oxidising,,2.1,1000,hot-wire,2.82,17.3,69.0,7.3,1580,14,water-quench-1000,3,S-004,high,2025-06-18
+CC-0127,"high-alumina plastic, 70%",high-alumina,"plastic, high-alumina",70.0,24.7,,,,1600,oxidising,,1.8,1000,hot-wire,2.6,17.3,70.0,7.3,1530,14,water-quench-1000,3,"S-004;S-013",high,2025-07-19
+CC-0129,"high-alumina gunning, 60%",high-alumina,,60.0,34.7,,,,1550,oxidising,,1.7,1000,hot-wire,2.45,17.3,70.0,7.3,1480,14,water-quench-1000,3,S-004,high,2025-08-20
+CC-0130,"high-alumina ramming, 85%",high-alumina,,85.0,8.8,,,,1680,oxidising,,2.05,1000,hot-wire,2.78,18.2,77.0,8.2,1610,16,water-quench-1000,3,"S-004;S-013",high,2025-09-21
+CC-0133,"corundum brick, 96% Al2O3",corundum,tabular alumina brick,96.5,0.8,,,,1700,oxidising,,2.8,1000,hot-wire,3.05,16.7,102.0,11.1,1700,13,water-quench-1000,4,"S-004;S-019",high,2026-01-03
+CC-0135,tabular alumina castable,corundum,,96.5,0.8,,,,1750,oxidising,,3.2,1000,hot-wire,3.15,16.7,102.0,11.1,1700,13,water-quench-1000,4,"S-004;S-019",high,2026-02-04
+CC-0137,"corundum brick, 99% Al2O3",corundum,"sintered alumina brick;AL99",99.1,0.3,,0.0,0.0,1750,oxidising,,3.0,1000,hot-wire,3.1,17.5,85.0,9.5,1700,12,water-quench-1000,4,"S-004;S-019",high,2026-06-28
+CC-0139,white fused alumina brick,corundum,,96.5,0.8,,,,1800,oxidising,,4.2,1000,hot-wire,3.25,16.8,102.0,11.1,1700,13,water-quench-1000,4,"S-004;S-019",high,2026-04-06
+CC-0141,fused cast alumina,corundum,"beta-alumina, fused cast",97.2,1.0,,,,1800,oxidising,,5.0,1000,hot-wire,3.3,17.5,111.0,12.2,1700,14,water-quench-1000,5,"S-004;S-019",high,2026-05-07
+CC-0144,"corundum-mullite, 95%",corundum,,97.2,1.0,,,,1750,oxidising,,3.4,1000,hot-wire,3.0,17.5,111.0,12.3,1700,14,water-quench-1000,4,"S-004;S-019",high,2026-06-08
+CC-0146,alumina-chrome castable 95%,corundum,alumina-chrome,97.2,1.0,,5.5,,1800,oxidising,,3.6,1000,hot-wire,3.2,17.5,111.0,12.3,1700,14,water-quench-1000,5,"S-004;S-019",high,2026-01-09
+CC-0149,"alumina-spinel, 10% MgAl2O4",corundum,spinel castable,97.3,1.0,8.7,0.0,,1750,oxidising,,3.5,1000,hot-wire,2.95,17.5,111.0,12.3,1700,14,water-quench-1000,4,"S-004;S-019",high,2026-02-10
+CC-0152,"alumina-spinel, 20% MgAl2O4",corundum,,97.9,1.1,9.7,0.0,,1750,oxidising,,3.3,1000,hot-wire,2.98,18.3,120.0,13.4,1700,15,water-quench-1000,4,"S-004;S-019",high,2026-03-11
+CC-0155,"corundum ramming, 98%",corundum,,97.9,1.1,,,,1780,oxidising,,3.8,1000,hot-wire,3.18,18.3,120.0,13.5,1700,15,water-quench-1000,4,"S-004;S-019",high,2026-04-12
+CC-0160,clay-bonded silicon carbide,silicon-carbide,"SiC, clay bonded",,5.2,,,,1500,oxidising,,12.0,1000,hot-wire,2.55,18.8,144.0,26.9,1550,41,air-quench-1000,3,"S-007;S-022",medium,2025-04-02
+CC-0163,oxide-bonded silicon carbide,silicon-carbide,,,5.2,,,,1550,oxidising,,14.0,1000,hot-wire,2.58,18.8,145.0,26.9,1600,41,air-quench-1000,4,"S-007;S-022",high,2025-05-03
+CC-0166,nitride-bonded silicon carbide,silicon-carbide,Si3N4-bonded SiC,,5.2,,,,1600,oxidising,,15.0,1000,hot-wire,2.6,18.8,145.0,27.0,1650,41,air-quench-1000,4,"S-007;S-022",high,2025-06-04
+CC-0168,direct-bonded silicon carbide,silicon-carbide,,,5.3,,,,1650,oxidising,,20.0,1000,hot-wire,2.72,18.8,145.0,27.0,1700,41,air-quench-1000,5,"S-007;S-022",medium,2025-07-05
+CC-0170,recrystallised silicon carbide,silicon-carbide,ReSiC,,5.9,,,,1650,oxidising,,25.0,1000,hot-wire,2.68,19.8,158.0,29.5,1700,44,air-quench-1000,4,"S-007;S-022",high,2025-08-06
+CC-0173,"SiC castable, 70% SiC",silicon-carbide,,,5.9,,,17.8,1550,reducing,1000,9.5,1000,hot-wire,2.55,19.8,158.0,29.6,1600,44,air-quench-1000,4,"S-007;S-022",high,2025-09-07
+CC-0175,"SiC castable, 85% SiC",silicon-carbide,,,5.9,,,17.8,1600,reducing,1000,16.0,1000,hot-wire,2.65,19.8,158.0,29.6,1650,44,air-quench-1000,4,"S-007;S-022",medium,2025-10-08
+CC-0177,"SiC ramming, nitride-bonded",silicon-carbide,,,5.9,,,,1600,oxidising,,14.5,1000,hot-wire,2.62,19.9,158.0,29.6,1650,45,air-quench-1000,4,"S-007;S-022",high,2025-11-09
+CC-0179,"SiC plate, kiln furniture",silicon-carbide,"batt, SiC",,5.9,,,,1600,oxidising,,22.0,1000,hot-wire,2.7,19.9,158.0,29.7,1650,45,air-quench-1000,3,"S-007;S-022",high,2025-04-10
+CC-0180,"SiC-graphite, 15% C",silicon-carbide,carbon-bonded SiC,,1.5,,,10.8,1550,reducing,1000,30.0,1000,hot-wire,2.45,12.8,71.0,12.1,1600,23,air-quench-1000,4,"S-007;S-022",medium,2025-05-11
+CC-0185,sintered magnesia 90,magnesia,,,0.9,89.1,,,1650,oxidising,,3.8,1000,hot-wire,2.85,14.7,46.0,5.8,1600,4,water-quench-1000,3,"S-009;S-016",medium,2026-01-04
+CC-0188,sintered magnesia 95,magnesia,,,0.9,89.1,,,1680,oxidising,,4.2,1000,hot-wire,2.9,14.7,46.0,5.8,1630,4,water-quench-1000,4,"S-009;S-016",high,2026-02-05
+CC-0191,sintered magnesia 97,magnesia,periclase brick,,1.3,90.4,,,1700,oxidising,,4.5,1000,hot-wire,2.95,15.4,52.0,6.7,1650,5,water-quench-1000,4,"S-009;S-016",high,2026-03-06
+CC-0193,fused magnesia 98,magnesia,,,1.3,90.4,,,1750,oxidising,,5.0,1000,hot-wire,3.0,15.4,52.0,6.7,1700,5,water-quench-1000,4,"S-009;S-016",medium,2026-04-07
+CC-0196,forsterite brick,magnesia,Mg2SiO4 brick,,1.4,90.4,,,1650,oxidising,,2.6,1000,hot-wire,2.7,15.5,52.0,6.7,1600,5,water-quench-1000,3,"S-009;S-016",high,2026-05-08
+CC-0199,magnesia-spinel brick,magnesia,mag-spinel,6.7,1.4,90.5,,,1700,oxidising,,3.2,1000,hot-wire,2.92,15.5,52.0,6.7,1650,5,water-quench-1000,4,"S-009;S-016",high,2026-06-09
+CC-0202,"dolomite brick, pitch-bonded",magnesia,"doloma, pitch-bonded",,1.3,90.2,,,1650,oxidising,,3.2,1000,hot-wire,2.8,15.3,51.0,6.5,1600,5,water-quench-1000,4,"S-009;S-016",medium,2026-07-10
+CC-0204,"dolomite brick, fired",magnesia,,,1.3,90.2,,,1700,oxidising,,3.4,1000,hot-wire,2.85,15.3,51.0,6.6,1650,5,water-quench-1000,4,"S-009;S-016",high,2026-01-11
+CC-0206,"magnesia castable, 90%",magnesia,,,1.3,90.2,,,1650,oxidising,,3.6,1000,hot-wire,2.88,15.3,51.0,6.6,1600,5,water-quench-1000,3,"S-009;S-016",high,2026-02-12
+CC-0208,magnesia ramming mix,magnesia,,,1.3,90.3,,,1680,oxidising,,3.9,1000,hot-wire,2.9,15.4,51.0,6.6,1630,5,water-quench-1000,3,"S-009;S-016",medium,2026-03-13
+CC-0209,magnesia gunning mix,magnesia,,,1.3,90.3,,,1600,oxidising,,3.5,1000,hot-wire,2.8,15.4,51.0,6.6,1550,5,water-quench-1000,3,"S-009;S-016",high,2026-04-14
+CC-0210,"fused magnesia, large crystal",magnesia,,,1.7,91.5,,,1750,oxidising,,5.2,1000,hot-wire,3.02,16.1,58.0,7.4,1700,5,water-quench-1000,4,"S-009;S-016",high,2026-05-15
+CC-0211,magnesia-carbon 10% C,magnesia-carbon,,,0.9,80.9,,10.0,1700,reducing,1200,6.8,1000,hot-wire,2.92,5.1,47.0,8.8,1700,68,air-quench-1000,5,"S-009;S-025",high,2026-02-05
+CC-0213,magnesia-carbon 14% C,magnesia-carbon,,,0.9,80.9,,14.0,1700,reducing,1200,8.0,1000,hot-wire,2.95,5.1,47.0,8.8,1700,68,air-quench-1000,5,"S-009;S-025",high,2026-03-06
+CC-0215,magnesia-carbon 18% C,magnesia-carbon,,,0.9,81.0,,18.0,1700,reducing,1200,9.5,1000,hot-wire,2.98,5.1,47.0,8.8,1700,68,air-quench-1000,5,"S-009;S-025",high,2026-04-07
+CC-0217,alumina-magnesia-carbon,magnesia-carbon,AMC,6.1,0.9,81.0,,11,1700,reducing,1200,7.2,1000,hot-wire,3.05,5.1,47.0,8.9,1700,69,air-quench-1000,5,"S-009;S-025",high,2026-05-08
+CC-0219,"magnesia-carbon 6% C, low carbon",magnesia-carbon,,,0.9,81.0,,6.0,1700,reducing,1200,5.2,1000,hot-wire,2.9,5.2,48.0,8.9,1700,69,air-quench-1000,4,"S-009;S-025",high,2026-06-09
+CC-0221,"magnesia-carbon, antioxidant Al",magnesia-carbon,,,1.1,82.7,,12,1700,reducing,1200,7.0,1000,hot-wire,2.96,5.9,52.0,9.9,1700,79,air-quench-1000,5,"S-009;S-025",high,2026-07-10
+CC-0223,dolomite-carbon 12% C,magnesia-carbon,,,1.1,82.8,,12.0,1680,reducing,1200,6.4,1000,hot-wire,2.82,5.9,52.0,9.9,1680,79,air-quench-1000,4,"S-009;S-025",high,2026-02-11
+CC-0225,"magnesia-carbon, ladle slagline",magnesia-carbon,,,1.1,82.8,,12,1700,reducing,1200,8.5,1000,hot-wire,3.0,5.9,52.0,9.9,1700,79,air-quench-1000,5,"S-009;S-025",high,2026-03-12
+CC-0228,"magnesia-chrome, direct-bonded",chrome-bearing,,6.4,2.5,44.7,23.2,,1700,oxidising,,3.2,1000,hot-wire,3.08,18.4,69.0,7.9,1670,9,water-quench-1000,5,"S-016;S-020",high,2025-06-03
+CC-0230,"magnesia-chrome, fused grain",chrome-bearing,,7.3,2.8,48.4,26.1,,1750,oxidising,,3.0,1000,hot-wire,3.2,19.3,76.0,8.7,1720,11,water-quench-1000,5,"S-016;S-020",high,2025-07-04
+CC-0233,"magnesia-chrome, rebonded",chrome-bearing,,7.3,2.8,48.5,26.1,,1700,oxidising,,3.4,1000,hot-wire,3.12,19.3,76.0,8.7,1670,11,water-quench-1000,5,"S-016;S-020",high,2025-08-05
+CC-0236,chrome-corundum,chrome-bearing,,35.5,2.9,48.5,26.2,,1750,oxidising,,2.6,1000,hot-wire,3.4,19.3,76.0,8.7,1720,11,water-quench-1000,5,"S-016;S-020",high,2025-09-06
+CC-0238,"chrome-magnesia, pitch-impregnated",chrome-bearing,,7.3,2.9,48.6,26.3,,1700,oxidising,,3.3,1000,hot-wire,3.15,19.3,76.0,8.7,1670,11,water-quench-1000,5,"S-016;S-020",high,2025-10-07
+CC-0240,"chrome ore brick, 30% Cr2O3",chrome-bearing,,8.2,3.2,52.3,29.1,,1700,oxidising,,2.9,1000,hot-wire,3.3,20.2,82.0,9.5,1670,12,water-quench-1000,4,"S-016;S-020",high,2025-11-08
+CC-0241,chrome-alumina castable,chrome-bearing,,38.6,3.2,52.3,29.1,,1650,oxidising,,,,,3.05,20.2,82.0,9.5,1620,12,water-quench-1000,4,"S-016;S-020",low,2025-06-09
+CC-0243,picrochromite brick,chrome-bearing,,8.2,3.2,52.4,29.2,,1750,oxidising,,3.1,1000,hot-wire,3.25,20.2,82.0,9.5,1720,12,water-quench-1000,5,"S-016;S-020",high,2025-07-10
+CC-0250,"zirconia, MgO-stabilised",zirconia-bearing,,,31.2,4.7,,,1800,oxidising,,2.2,1000,hot-wire,5.2,19.2,165.0,18.5,1780,18,prism-950,4,"S-012;S-018",high,2025-05-08
+CC-0253,"zirconia, Y2O3-stabilised",zirconia-bearing,,,31.3,,,,1900,oxidising,,2.0,1000,hot-wire,5.6,19.3,165.0,18.5,1880,18,prism-950,4,"S-012;S-018",high,2025-06-09
+CC-0255,"zircon brick, fired",zirconia-bearing,,,31.3,,,,1600,oxidising,,2.8,1000,hot-wire,3.55,19.3,165.0,18.5,1580,18,prism-950,3,"S-012;S-018",high,2025-07-10
+CC-0258,"zirconia, CaO-stabilised",zirconia-bearing,,,31.4,,,,1800,oxidising,,2.0,1000,calculated,4.9,19.3,166.0,18.6,1780,18,prism-950,4,"S-012;S-018",high,2025-08-11
+CC-0261,"AZS 33, fused cast",zirconia-bearing,AZS,45.0,12.1,,,,1700,oxidising,,4.5,1000,hot-wire,3.75,1.0,61.0,8.1,1680,6,prism-950,5,"S-012;S-018",high,2025-09-12
+CC-0263,"AZS 41, fused cast",zirconia-bearing,AZS,45.1,12.2,,,,1700,oxidising,,5.0,1000,hot-wire,3.95,1.0,61.0,8.1,1680,6,prism-950,5,"S-012;S-018",high,2025-10-13
+CC-0264,mullite-zirconia,zirconia-bearing,,20.1,12.2,,,,1700,oxidising,,2.2,1000,hot-wire,2.8,14.1,61.0,8.1,1680,6,prism-950,4,"S-012;S-018",high,2025-11-14
+CC-0267,zircon brick,zirconia-bearing,,,12.3,,,,1600,oxidising,,2.8,1000,calculated,3.6,14.1,61.0,8.1,1580,6,prism-950,3,"S-012;S-018",low,2025-05-15
+CC-0285,"carbon block, baked",carbon-graphite,recarburiser block,,,,,78,1800,reducing,600,12.0,1000,hot-wire,1.6,15.3,30.0,9.3,,91,air-quench-1000,4,S-014,medium,2025-03-06
+CC-0288,"graphite block, extruded",carbon-graphite,,,,,,78,2000,inert,500,85.0,1000,hot-wire,1.75,15.3,30.0,9.3,,91,air-quench-1000,5,S-014,high,2025-04-07
+CC-0290,"graphite block, isostatic",carbon-graphite,,,,,,82,2000,inert,500,110.0,1000,hot-wire,1.82,16.8,34.0,10.8,,110,air-quench-1000,5,S-014,medium,2025-05-08
+CC-0292,carbon ramming paste,carbon-graphite,,,,,,82,1500,reducing,600,10.0,1000,hot-wire,1.55,16.8,34.0,10.8,,110,air-quench-1000,4,S-014,high,2025-06-09
+CC-0295,semi-graphitic block,carbon-graphite,,,,,,82,1800,inert,500,35.0,1000,hot-wire,1.68,16.8,34.0,10.8,,110,air-quench-1000,4,S-014,low,2025-07-10
+CC-0298,carbon-bonded alumina-graphite,carbon-graphite,,48.1,,,,82,1600,inert,500,18.0,1000,hot-wire,2.4,16.9,34.0,10.9,,111,air-quench-1000,4,S-014,high,2025-08-11
+CC-0305,"insulating firebrick, class 20",insulating,IFB 20,56.6,,,,,1100,oxidising,,0.25,400,panel,0.48,65.0,3.7,,980,,,1,S-003,medium,2026-01-02
+CC-0308,"insulating firebrick, class 23",insulating,IFB 23,56.8,,,,,1260,oxidising,,0.3,400,panel,0.55,65.0,3.7,,1140,,,1,"S-003;S-017",medium,2026-02-03
+CC-0311,"insulating firebrick, class 23",insulating,IFB 23,65.3,,,,,1260,oxidising,,0.3,400,panel,0.55,69.0,4.6,,1140,,,1,S-003,medium,2026-03-04
+CC-0313,"insulating firebrick, class 26",insulating,IFB 26,65.5,,,,,1430,oxidising,,0.42,1000,panel,0.8,69.0,4.6,,1310,,,1,"S-003;S-017",medium,2026-04-05
+CC-0315,"insulating firebrick, class 28",insulating,IFB 28,65.6,,,,,1540,oxidising,,0.5,1000,panel,0.9,69.0,4.6,,1420,,,1,S-003,medium,2026-05-06
+CC-0317,"insulating firebrick, class 32",insulating,IFB 32,65.7,,,,,1760,oxidising,,0.65,1000,panel,1.1,69.0,4.6,,1640,,,1,"S-003;S-017",medium,2026-06-07
+CC-0320,"insulating castable, 1.2 g/cm3",insulating,,,,,,,1300,oxidising,,0.45,1000,panel,1.18,72.0,5.5,,,,,1,S-003,medium,2026-01-08
+CC-0328,"lightweight castable, 1.0 g/cm3",insulating,,,,,,,1100,oxidising,,0.35,400,panel,0.98,73.0,5.5,,,,,1,"S-003;S-017",medium,2026-02-09
+CC-0331,bubble alumina castable,insulating,,83.4,,,,,1700,oxidising,,1.2,1000,panel,1.45,76.0,6.4,,,,,2,S-003,medium,2026-03-10
+CC-0334,"ceramic fibre blanket, 1260 class",insulating,,,51.7,,,,1200,oxidising,,0.18,400,panel,0.128,76.0,,,,,,1,"S-003;S-017",medium,2026-04-11
+CC-0337,"ceramic fibre board, 1430 class",insulating,,,51.7,,,,1400,oxidising,,0.22,400,panel,0.32,76.0,6.5,,,,,1,S-003,low,2026-05-12
+CC-0339,"ceramic fibre module, 1430",insulating,,,51.7,,,,1400,oxidising,,0.2,400,panel,0.19,76.0,,,,,,1,"S-003;S-017",medium,2026-06-13
+CC-0341,calcium silicate board,insulating,,,53.6,,,,1000,oxidising,,0.1,400,panel,0.25,79.0,,,,,,1,S-003,medium,2026-01-14
+CC-0344,microporous panel,insulating,,,,,,,1000,oxidising,,0.03,400,panel,,,7.4,,,,,1,"S-003;S-017",low,2026-02-15
