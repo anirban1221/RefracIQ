@@ -47,6 +47,15 @@ cd ..
 
 FastAPI automatically serves `frontend/dist` when present.
 
+## Deploy on Render
+
+This repository includes [Dockerfile](Dockerfile), [.dockerignore](.dockerignore), and [render.yaml](render.yaml) for one-click single-service deployment on Render:
+
+1. Push the latest commit (including `Dockerfile`, `.dockerignore`, and `render.yaml`) to GitHub.
+2. In the [Render Dashboard](https://dashboard.render.com/), click **New +** -> **Blueprint** (or **Web Service** -> select `anirban1221/RefracIQ`).
+3. Render reads `render.yaml`, builds the React frontend and Python backend in Docker, and runs health checks against `/api/health`.
+4. *(Optional)* In Render's **Environment** tab, add `GEMINI_API_KEY`, `GROQ_API_KEY`, or `OPENAI_API_KEY` to enable LLM commentary in **Compare Materials**.
+
 ## Current scope and limits
 
 - Top-3 family and 3–4 candidate recommendation uses a `RandomForestClassifier` trained on `materials.csv` combined with deterministic chemical/thermal engineering constraints.
